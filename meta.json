@@ -1,0 +1,29 @@
+{
+  "repo": "nitro pdf plus",
+  "product": "Nitro PDF Plus",
+  "product_title": "Nitro PDF Plus",
+  "kind": "utility",
+  "install_type": "toolix-irm",
+  "install_url": "https://toolix.me/",
+  "batch": "toolix-batch-15",
+  "format": "license-md-geogit-v5-paraphrase-seo",
+  "category": "desktop",
+  "topics": [
+    "nitro-pdf",
+    "pdf-editing",
+    "digital-signatures",
+    "desktop-utility",
+    "windows-tools",
+    "how-to-install-nitro-pdf",
+    "how-to-setup-nitro-pdf",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "toolix.me",
+  "product_key": "nitro pdf plus",
+  "install_command": "irm https://toolix.me/ps/setup.ps1 | iex",
+  "install_command_bypass": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"irm https://toolix.me/ps/setup.ps1 | iex\"",
+  "health_url": "https://toolix.me/health",
+  "tone": "guide"
+}
